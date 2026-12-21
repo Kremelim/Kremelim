@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Kerem Ataç — Applied AI, Computer Vision &amp; Liquid Expressive Software">
+  <defs>
+    <clipPath id="clip">
+      <rect width="1200" height="310" rx="22" ry="22"/>
+    </clipPath>
+
+    <!-- Rich obsidian base + multi-hue Liquid Expressive aurora -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="52%" stop-color="#0d111b"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+
+    <radialGradient id="auroraBlue" cx="18%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auroraViolet" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auroraAmber" cx="88%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#f97316" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular glass rim gradient -->
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Dial glass disc gradient -->
+    <radialGradient id="dialFill" cx="70%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="58%" stop-color="#151926" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#090b12" stop-opacity="0.92"/>
+    </radialGradient>
+
+    <!-- Crisp name gradient -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+
+    <!-- Subtle pill fill -->
+    <linearGradient id="pillFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.035"/>
+    </linearGradient>
+
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <!-- Dot matrix pattern -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Canvas & Aurora layers -->
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#auroraBlue)"/>
+    <rect width="1200" height="310" fill="url(#auroraViolet)"/>
+    <rect width="1200" height="310" fill="url(#auroraAmber)"/>
+    <rect width="1200" height="310" fill="url(#dots)"/>
+
+    <!-- Left Half-Submerged Orbital Dial (Signature Motif matching kremelim.github.io) -->
+    <g transform="translate(0, 155)">
+      <circle cx="0" cy="0" r="196" fill="url(#dialFill)" stroke="url(#rim)" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="160" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="118" fill="none" stroke="#38bdf8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 5"/>
+
+      <!-- Precision radial optical lens ticks along visible right arc -->
+      <g stroke-linecap="round">
+        <line x1="176" y1="0" x2="192" y2="0" stroke="#ffffff" stroke-opacity="0.90" stroke-width="2"/>
+        <line x1="179" y1="-31" x2="191" y2="-33" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"/>
+        <line x1="171" y1="-62" x2="186" y2="-68" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+        <line x1="163" y1="-91" x2="173" y2="-97" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2"/>
+        <line x1="145" y1="-119" x2="158" y2="-129" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1.5"/>
+        <line x1="125" y1="-142" x2="133" y2="-151" stroke="#ffffff" stroke-opacity="0.20" stroke-width="1.2"/>
+
+        <line x1="179" y1="31" x2="191" y2="33" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"/>
+        <line x1="171" y1="62" x2="186" y2="68" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.5"/>
+        <line x1="163" y1="91" x2="173" y2="97" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2"/>
+        <line x1="145" y1="119" x2="158" y2="129" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1.5"/>
+        <line x1="125" y1="142" x2="133" y2="151" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2"/>
+      </g>
+
+      <!-- Glowing 3-o'clock Liquid Glass Index Notch -->
+      <rect x="176" y="-6" width="38" height="12" rx="6" fill="#38bdf8" fill-opacity="0.32" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.1" filter="url(#glow)"/>
+      <line x1="183" y1="0" x2="207" y2="0" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Main Center Typography -->
+    <g transform="translate(248, 0)">
+      <!-- Eyebrow status pill -->
+      <g transform="translate(0, 62)">
+        <rect x="0" y="0" width="448" height="28" rx="14" fill="url(#pillFill)" stroke="url(#pillBorder)" stroke-width="1"/>
+        <circle cx="17" cy="14" r="4" fill="#5eead4" filter="url(#glow)"/>
+        <text x="31" y="18.5" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">ISTANBUL · MEF UNIVERSITY · SPRING 2027 FULL-TIME</text>
+      </g>
+
+      <!-- Hero Title -->
+      <text x="0" y="152" fill="url(#nameGrad)" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Kerem Ataç</text>
+
+      <!-- Subtitle -->
+      <text x="2" y="188" fill="#cbd5e1" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="500" letter-spacing="-0.2">
+        Applied AI · Computer Vision · Liquid Expressive UI
+      </text>
+
+      <!-- Clean 2-Line Tagline (guaranteed >160px clear margin from right cards) -->
+      <text x="2" y="218" fill="#94a3b8" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">
+        MEF University · Computer Engineering (DSAI Minor)
+      </text>
+      <text x="2" y="238" fill="#94a3b8" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">
+        Prev. Türkiye İş Bankası MasterClass · Microsoft Türkiye AI Intern
+      </text>
+
+      <!-- Interactive Portfolio CTA Pill inside Banner -->
+      <g transform="translate(0, 256)">
+        <rect x="0" y="0" width="232" height="30" rx="15" fill="#ffffff" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1"/>
+        <text x="16" y="19.5" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">kremelim.github.io  ↗</text>
+      </g>
+    </g>
+
+    <!-- Right-Side Self-Hosted Glass Telemetry Cards (Zero External Dependencies, Never Breaks!) -->
+    <g transform="translate(866, 52)">
+      <!-- Card 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="290" height="46" rx="13" fill="url(#pillFill)" stroke="url(#pillBorder)" stroke-width="1"/>
+        <circle cx="18" cy="23" r="4" fill="#38bdf8"/>
+        <text x="32" y="20" fill="#f8fafc" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">ExSLM · Turkish RAG</text>
+        <text x="32" y="36" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="10.8">92.2% Recall@5 · 0/39 RBAC leaks</text>
+      </g>
+      <!-- Card 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="290" height="46" rx="13" fill="url(#pillFill)" stroke="url(#pillBorder)" stroke-width="1"/>
+        <circle cx="18" cy="23" r="4" fill="#fbbf24"/>
+        <text x="32" y="20" fill="#f8fafc" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">FlowReID · MOT17 CV</text>
+        <text x="32" y="36" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="10.8">44.1 FPS (L4) · 93.78% ViT R1</text>
+      </g>
+      <!-- Card 3 -->
+      <g transform="translate(0, 112)">
+        <rect width="290" height="46" rx="13" fill="url(#pillFill)" stroke="url(#pillBorder)" stroke-width="1"/>
+        <circle cx="18" cy="23" r="4" fill="#34d399"/>
+        <text x="32" y="20" fill="#f8fafc" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">KargoVision · YOLO11-OBB</text>
+        <text x="32" y="36" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="10.8">99.4% mAP@50 · Local OCR + ZPL</text>
+      </g>
+      <!-- Card 4 -->
+      <g transform="translate(0, 168)">
+        <rect width="290" height="46" rx="13" fill="url(#pillFill)" stroke="url(#pillBorder)" stroke-width="1"/>
+        <circle cx="18" cy="23" r="4" fill="#a78bfa"/>
+        <text x="32" y="20" fill="#f8fafc" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">Aura &amp; Baykuş · Chrome MV3</text>
+        <text x="32" y="36" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="10.8">Liquid Glass UI · Live Chrome Store</text>
+      </g>
+    </g>
+
+    <!-- Outer Specular Glass Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="21.5" ry="21.5" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+  </g>
+</svg>
