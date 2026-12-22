@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://kremelim.github.io/" target="_blank">
+<a href="https://kerematac.com.tr/" target="_blank">
   <img src="./assets/banner.svg" alt="Kerem Ataç — Applied AI, Computer Vision & Liquid Expressive Software" width="100%" />
 </a>
 
 <br /><br />
 
-<a href="https://kremelim.github.io/">
-  <img src="https://img.shields.io/badge/Interactive_Portfolio-kremelim.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=0b0c10" alt="Portfolio" />
+<a href="https://kerematac.com.tr/">
+  <img src="https://img.shields.io/badge/Interactive_Portfolio-kerematac.com.tr-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=0b0c10" alt="Portfolio" />
 </a>
 <a href="https://linkedin.com/in/kerematac">
   <img src="https://img.shields.io/badge/LinkedIn-kerematac-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -41,7 +41,7 @@ Previously completed the <b>Türkiye İş Bankası MasterClass</b> (Data Analyti
       <br />
       <strong>Aura — Liquid Glass New Tab</strong> &nbsp;<code>Chrome MV3</code> <code>OKLCH</code><br />
       <sub>Zero-framework Manifest V3 workspace with 4-layer Apple Liquid Glass, 5 dynamic themes, live media dock &amp; ~0% idle CPU.</sub><br />
-      <a href="https://github.com/Kremelim/aura-newtab">Repository →</a> · <a href="https://kremelim.github.io/#chapter-aura">Live Theme Preview →</a>
+      <a href="https://github.com/Kremelim/aura-newtab">Repository →</a> · <a href="https://kerematac.com.tr/#chapter-aura">Live Theme Preview →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Kremelim/exslm-turkish-rag-architecture">
@@ -133,5 +133,5 @@ Previously completed the <b>Türkiye İş Bankası MasterClass</b> (Data Analyti
 
 <div align="center">
   <br />
-  <sub>Explore the full interactive Orbital Dial showcase at <a href="https://kremelim.github.io/"><b>kremelim.github.io</b></a></sub>
+  <sub>Explore the full interactive Orbital Dial showcase at <a href="https://kerematac.com.tr/"><b>kerematac.com.tr</b></a></sub>
 </div>
